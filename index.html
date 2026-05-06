@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Ashu Sharan — Frontend Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+
+<!-- CURSOR -->
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-initials">AS</div>
+  <div class="loader-bar-wrap">
+    <div class="loader-bar"></div>
+  </div>
+</div>
+
+<!-- PARTICLE CANVAS -->
+<canvas id="particle-canvas"></canvas>
+
+<!-- PAGE -->
+<div class="page">
+
+  <!-- NAV -->
+  <nav>
+    <a href="#hero" class="nav-logo">Ashu Sharan</a>
+    <ul class="nav-links">
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#resume">Resume</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode" title="Toggle theme">☀</button>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-left reveal-left">
+      <div class="availability-tag">Available for Opportunities</div>
+      <h1 class="hero-name">ASHU<br/>SHARAN</h1>
+      <p class="hero-role">Frontend Developer · React.js · JavaScript (ES6+)</p>
+      <p class="hero-desc">Results-driven Front-End Developer with 3+ years building scalable, high-performance enterprise web applications in digital banking environments. Specializing in React.js, TypeScript, HTML5, CSS3 and modern UI development.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn btn-primary">Get In Touch</a>
+        <a href="#experience" class="btn btn-secondary">View Work</a>
+      </div>
+    </div>
+    <div class="hero-right reveal-right">
+      <div class="hero-orb"></div>
+      <div class="hero-card">
+        <div class="card-avatar">
+          <img src="assets/images/profile.jpeg" alt="Portrait of Ashu Sharan"/>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap">
+    <div class="marquee-track" id="marqueeTrack">
+      <div class="marquee-item"><span class="dot" style="background:var(--indigo)"></span> Infosys Finacle</div>
+      <div class="marquee-item"><span class="dot" style="background:var(--pink)"></span> React.js</div>
+      <div class="marquee-item"><span class="dot" style="background:var(--cyan)"></span> Digital Banking</div>
+      <div class="marquee-item"><span class="dot" style="background:var(--amber)"></span> Polymer.js</div>
+      <div class="marquee-item"><span class="dot" style="background:var(--indigo)"></span> REST APIs</div>
+      <div class="marquee-item"><span class="dot" style="background:var(--pink)"></span> DEH Middleware</div>
+      <div class="marquee-item"><span class="dot" style="background:var(--cyan)"></span> JavaScript ES6+</div>
+      <div class="marquee-item"><span class="dot" style="background:var(--amber)"></span> TypeScript</div>
+      <div class="marquee-item"><span class="dot" style="background:var(--indigo)"></span> Infosys Finacle</div>
+      <div class="marquee-item"><span class="dot" style="background:var(--pink)"></span> React.js</div>
+      <div class="marquee-item"><span class="dot" style="background:var(--cyan)"></span> Digital Banking</div>
+      <div class="marquee-item"><span class="dot" style="background:var(--amber)"></span> Polymer.js</div>
+      <div class="marquee-item"><span class="dot" style="background:var(--indigo)"></span> REST APIs</div>
+      <div class="marquee-item"><span class="dot" style="background:var(--pink)"></span> DEH Middleware</div>
+      <div class="marquee-item"><span class="dot" style="background:var(--cyan)"></span> JavaScript ES6+</div>
+      <div class="marquee-item"><span class="dot" style="background:var(--amber)"></span> TypeScript</div>
+    </div>
+  </div>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-label">Expertise</div>
+    <h2 class="section-title reveal">Technical Skills</h2>
+    <p class="section-sub reveal">Technologies and tools I've mastered across frontend development and enterprise banking systems.</p>
+    <div class="skills-grid">
+      <div class="skills-bars reveal-left">
+        <div class="skill-item" data-pct="92">
+          <div class="skill-top"><span class="skill-name">React.js</span><span class="skill-pct">92%</span></div>
+          <div class="skill-track"><div class="skill-fill s-indigo"></div></div>
+        </div>
+        <div class="skill-item" data-pct="90">
+          <div class="skill-top"><span class="skill-name">JavaScript (ES6+)</span><span class="skill-pct">90%</span></div>
+          <div class="skill-track"><div class="skill-fill s-pink"></div></div>
+        </div>
+        <div class="skill-item" data-pct="82">
+          <div class="skill-top"><span class="skill-name">Polymer.js</span><span class="skill-pct">82%</span></div>
+          <div class="skill-track"><div class="skill-fill s-cyan"></div></div>
+        </div>
+        <div class="skill-item" data-pct="85">
+          <div class="skill-top"><span class="skill-name">HTML5 / CSS3</span><span class="skill-pct">85%</span></div>
+          <div class="skill-track"><div class="skill-fill s-amber"></div></div>
+        </div>
+        <div class="skill-item" data-pct="78">
+          <div class="skill-top"><span class="skill-name">TypeScript</span><span class="skill-pct">78%</span></div>
+          <div class="skill-track"><div class="skill-fill s-indigo"></div></div>
+        </div>
+        <div class="skill-item" data-pct="75">
+          <div class="skill-top"><span class="skill-name">Redux</span><span class="skill-pct">75%</span></div>
+          <div class="skill-track"><div class="skill-fill s-pink"></div></div>
+        </div>
+        <div class="skill-item" data-pct="80">
+          <div class="skill-top"><span class="skill-name">REST API Integration</span><span class="skill-pct">80%</span></div>
+          <div class="skill-track"><div class="skill-fill s-cyan"></div></div>
+        </div>
+      </div>
+      <div class="chips-section reveal-right">
+        <p class="chips-title">All Technologies</p>
+        <div class="chips-cloud">
+          <span class="chip chip-indigo">React.js</span>
+          <span class="chip chip-pink">Polymer.js</span>
+          <span class="chip chip-cyan">JavaScript ES6+</span>
+          <span class="chip chip-amber">TypeScript</span>
+          <span class="chip chip-indigo">Redux</span>
+          <span class="chip chip-pink">HTML5</span>
+          <span class="chip chip-cyan">CSS3</span>
+          <span class="chip chip-amber">Vite</span>
+          <span class="chip chip-indigo">Git / GitHub</span>
+          <span class="chip chip-pink">Postman</span>
+          <span class="chip chip-cyan">MongoDB</span>
+          <span class="chip chip-amber">Oracle SQL</span>
+          <span class="chip chip-indigo">REST APIs</span>
+          <span class="chip chip-pink">Chrome DevTools</span>
+          <span class="chip chip-cyan">DEH Middleware</span>
+          <span class="chip chip-amber">Agile / Scrum</span>
+          <span class="chip chip-indigo">Browser Logs</span>
+          <span class="chip chip-pink">Network Traces</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="section-label">Career</div>
+    <h2 class="section-title reveal">Work Experience</h2>
+    <p class="section-sub reveal">Enterprise-grade frontend development in high-availability digital banking systems.</p>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot" style="border-color:var(--blue)"></div>
+        <div class="exp-card">
+          <div class="exp-top">
+            <div class="logo-badge company-logo">
+              <img src="assets/images/finacle.png" alt="Infosys logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"/>
+              <span class="logo-fallback">INFY</span>
+            </div>
+            <div style="flex:1;">
+              <div class="exp-header">
+                <div class="exp-title">Senior Systems Engineer</div>
+                <div class="exp-badge">Current</div>
+              </div>
+              <div class="exp-company">Infosys Finacle</div>
+            </div>
+          </div>
+          <div class="exp-meta">
+            <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px; margin-right:6px;">
+              <path d="M12 21s-6-4.35-6-10a6 6 0 1 1 12 0c0 5.65-6 10-6 10Z"></path>
+              <circle cx="12" cy="11" r="2.2"></circle>
+            </svg>
+            Bengaluru, India &nbsp;·&nbsp; Jul 2023 – Present
+          </div>
+          <ul class="exp-points">
+            <li>Developed and enhanced reusable UI components using React.js and Polymer.js for enterprise online banking applications.</li>
+            <li>Diagnosed and resolved 15+ critical UI and functional defects, improving application stability and reducing repeat incidents.</li>
+            <li>Performed deep root cause analysis of production issues using browser logs, network traces, and middleware logs.</li>
+            <li>Integrated and validated REST API responses within the Digital Engagement Hub (DEH), ensuring seamless frontend-backend communication.</li>
+            <li>Delivered multiple production-ready fixes with minimal customer impact in high-availability banking systems.</li>
+            <li>Collaborated with backend and QA teams to troubleshoot integration issues and ensure smooth releases.</li>
+            <li>Authored detailed Knowledge Articles (KA) for recurring defects, improving team efficiency and reducing duplicate incidents.</li>
+          </ul>
+          <div class="exp-chips">
+            <span class="chip chip-indigo">React.js</span>
+            <span class="chip chip-pink">JavaScript(ES6+)</span>
+            <span class="chip chip-pink">Polymer.js</span>
+            <span class="chip chip-cyan">REST APIs</span>
+            <span class="chip chip-amber">DEH</span>
+            <span class="chip chip-indigo">Root Cause Analysis</span>
+          </div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot" style="border-color:var(--pink)"></div>
+        <div class="exp-card">
+          <div class="exp-top">
+            <div class="logo-badge company-logo">
+              <img src="assets/images/infosys.png" alt="Infosys logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"/>
+              <span class="logo-fallback">INFY</span>
+            </div>
+            <div style="flex:1;">
+              <div class="exp-header">
+                <div class="exp-title">Systems Engineer Trainee</div>
+                <div class="exp-badge" style="background:var(--blue)">Training</div>
+              </div>
+              <div class="exp-company">Infosys</div>
+            </div>
+          </div>
+          <div class="exp-meta">
+            <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px; margin-right:6px;">
+              <path d="M12 21s-6-4.35-6-10a6 6 0 1 1 12 0c0 5.65-6 10-6 10Z"></path>
+              <circle cx="12" cy="11" r="2.2"></circle>
+            </svg>
+            Mysore, India &nbsp;·&nbsp; Dec 2022 – Jul 2023
+          </div>
+          <ul class="exp-points">
+            <li>Completed intensive training in React.js, JavaScript (ES6+), HTML5, and CSS3, building a strong foundation in modern frontend development.</li>
+            <li>Developed and tested reusable UI components using React functional components in a simulated enterprise environment.</li>
+            <li>Implemented REST API integration for real-time data fetching and seamless frontend-backend communication.</li>
+            <li>Built reusable UI components and applied component-based architecture to improve code maintainability.</li>
+            <li>Utilized Git and Postman for version control and API testing during the development lifecycle.</li>
+            <li>Gained hands-on experience in debugging UI issues using DevTools and the browser console.</li>
+          </ul>
+          <div class="exp-chips">
+            <span class="chip chip-cyan">React.js</span>
+            <span class="chip chip-pink">JavaScript ES6+</span>
+            <span class="chip chip-indigo">HTML5 / CSS3</span>
+            <span class="chip chip-amber">Git</span>
+            <span class="chip chip-cyan">Postman</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-label">Portfolio</div>
+    <h2 class="section-title reveal">Featured Projects</h2>
+    <p class="section-sub reveal">Applications and components built during enterprise banking development.</p>
+    <div class="projects-grid">
+      <div class="project-card">
+        <span class="project-emoji">
+          <svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="14" rx="2"></rect>
+            <path d="M3 8h18"></path>
+            <path d="M8 20h8"></path>
+          </svg>
+        </span>
+        <div class="project-name">Online Banking UI Platform</div>
+        <div class="project-desc">Developed and maintained enterprise-scale banking application UI components used by thousands of banking customers, ensuring high availability and production stability.</div>
+        <div class="project-tags">
+          <span class="tag">React.js</span>
+          <span class="tag">Polymer.js</span>
+          <span class="tag">REST APIs</span>
+          <span class="tag">DEH</span>
+        </div>
+      </div>
+      <div class="project-card">
+        <span class="project-emoji">
+          <svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="14" rx="2"></rect>
+            <path d="M3 8h18"></path>
+            <path d="M8 20h8"></path>
+          </svg>
+        </span>
+        <div class="project-name">DEH API Integration Layer</div>
+        <div class="project-desc">Integrated and validated REST API responses within the Digital Engagement Hub middleware, ensuring seamless frontend-backend data flow in real-time banking operations.</div>
+        <div class="project-tags">
+          <span class="tag">REST API</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">Middleware</span>
+          <span class="tag">Postman</span>
+        </div>
+      </div>
+      <div class="project-card">
+        <span class="project-emoji">
+          <svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="14" rx="2"></rect>
+            <path d="M3 8h18"></path>
+            <path d="M8 20h8"></path>
+          </svg>
+        </span>
+        <div class="project-name">Reusable Component Library</div>
+        <div class="project-desc">Architected and built a library of reusable, cross-browser React functional components for the banking portal, reducing development time and improving code maintainability.</div>
+        <div class="project-tags">
+          <span class="tag">React.js</span>
+          <span class="tag">Redux</span>
+          <span class="tag">CSS3</span>
+          <span class="tag">TypeScript</span>
+        </div>
+      </div>
+      <div class="project-card">
+        <span class="project-emoji">
+          <svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="14" rx="2"></rect>
+            <path d="M3 8h18"></path>
+            <path d="M8 20h8"></path>
+          </svg>
+        </span>
+        <div class="project-name">Production Defect Resolution</div>
+        <div class="project-desc">Investigated and resolved 15+ critical production defects using browser logs, network traces, and middleware analysis — delivering fixes with minimal customer impact.</div>
+        <div class="project-tags">
+          <span class="tag">Chrome DevTools</span>
+          <span class="tag">Network Traces</span>
+          <span class="tag">Browser Logs</span>
+        </div>
+      </div>
+      <div class="project-card">
+        <span class="project-emoji">
+          <svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="14" rx="2"></rect>
+            <path d="M3 8h18"></path>
+            <path d="M8 20h8"></path>
+          </svg>
+        </span>
+        <div class="project-name">Knowledge Article Database</div>
+        <div class="project-desc">Authored structured Knowledge Articles for recurring defect patterns, creating team reference documentation that cut duplicate incident resolution time significantly.</div>
+        <div class="project-tags">
+          <span class="tag">Technical Writing</span>
+          <span class="tag">Root Cause Analysis</span>
+          <span class="tag">Agile</span>
+        </div>
+      </div>
+      <div class="project-card">
+        <span class="project-emoji">
+          <svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="14" rx="2"></rect>
+            <path d="M3 8h18"></path>
+            <path d="M8 20h8"></path>
+          </svg>
+        </span>
+        <div class="project-name">Cross-Browser UI Fixes</div>
+        <div class="project-desc">Identified and fixed UI inconsistencies across browsers and devices for banking portals, improving visual consistency and enhancing overall user experience for end customers.</div>
+        <div class="project-tags">
+          <span class="tag">CSS3</span>
+          <span class="tag">HTML5</span>
+          <span class="tag">Responsive Design</span>
+          <span class="tag">DevTools</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="section-label">Academic</div>
+    <h2 class="section-title reveal">Education & Certifications</h2>
+    <p class="section-sub reveal">Engineering foundation with continuous professional development.</p>
+    <div class="edu-grid">
+      <div class="edu-card">
+        <div class="edu-top">
+          <div class="logo-badge">
+            <img src="assets/images/college.jpeg" alt="Dr. B.C. Roy Engineering College logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"/>
+            <span class="logo-fallback">BCR</span>
+          </div>
+          <div class="edu-content">
+            <div class="edu-degree">Bachelors of Technology — Mechanical Engineering</div>
+            <div class="edu-school">Dr. B.C. Roy Engineering College, Durgapur (West Bengal)</div>
+            <div class="edu-meta">Aug 2018 – Jul 2022</div>
+            <div class="edu-gpa"> CGPA: 8.12 / 10</div>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+    <h3 style="font-family:var(--font-head);font-size:20px;font-weight:700;margin-top:52px;margin-bottom:20px;" class="reveal">Professional Certifications</h3>
+    <div class="certs-grid">
+      <div class="cert-card">
+        <div class="cert-icon">
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="8" r="5"></circle>
+            <path d="M8.21 13.89 7 22l5-3 5 3-1.21-8.11"></path>
+          </svg>
+        </div>
+        <div class="cert-name">Infosys Global Agile Developer Certification</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="8" r="5"></circle>
+            <path d="M8.21 13.89 7 22l5-3 5 3-1.21-8.11"></path>
+          </svg>
+        </div>
+        <div class="cert-name">Infosys Certified Java SE11 Developer</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="8" r="5"></circle>
+            <path d="M8.21 13.89 7 22l5-3 5 3-1.21-8.11"></path>
+          </svg>
+        </div>
+        <div class="cert-name">Infosys Certified Java SE8 Developer</div>
+      </div>
+    </div>
+  </section>
+
+<!-- Resume -->
+<section id="resume">
+  <div class="section-label">Resume</div>
+  <h2 class="section-title reveal">Download My Resume</h2>
+  <p class="section-sub reveal">
+    Want a detailed overview of my experience, skills, and projects ? Download my resume below.
+  </p>
+
+  <div class="resume-card reveal">
+    <div class="resume-left">
+      <div class="resume-icon">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M14 2H7a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9z"></path>
+          <path d="M14 2v7h7"></path>
+          <path d="M9 13h6"></path>
+          <path d="M9 17h6"></path>
+          <path d="M9 9h1"></path>
+        </svg>
+      </div>
+      <div>
+        <div class="resume-title">Ashu Sharan — Frontend Developer</div>
+        <div class="resume-sub">Updated 2026 · PDF Format</div>
+      </div>
+    </div>
+
+    <a href="assets/documents/ashu-sharan-frontend-resume.pdf" download class="btn btn-primary">
+      Download
+    </a>
+  </div>
+</section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-label">Connect</div>
+    <h2 class="section-title reveal">Get In Touch</h2>
+    <p class="section-sub reveal">Open to frontend developer opportunities focused on React.js and modern UI development.</p>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-card">
+          <div class="contact-icon" style="background:rgba(79,70,229,0.15);">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+              <path d="m4 7 8 6 8-6"></path>
+            </svg>
+          </div>
+          <div class="contact-detail">
+            <div class="label">Email</div>
+            <div class="value">
+              <a href="mailto:ashusharan4794@gmail.com">ashusharan4794@gmail.com</a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon" style="background:rgba(6,182,212,0.15);">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.79.63 2.65a2 2 0 0 1-.45 2.11L8 9.77a16 16 0 0 0 6.23 6.23l1.29-1.29a2 2 0 0 1 2.11-.45c.86.3 1.75.51 2.65.63A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+          </div>
+          <div class="contact-detail">
+            <div class="label">Contact</div>
+            <div class="value">+91-72958 67927</div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-social-wrap">
+        <div class="contact-card">
+          <div class="contact-icon" style="background:rgba(245,158,11,0.15);">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor">
+              <path d="M12 2C6.477 2 2 6.589 2 12.248c0 4.526 2.865 8.366 6.839 9.721.5.094.682-.221.682-.494 0-.244-.009-.89-.014-1.747-2.782.615-3.37-1.373-3.37-1.373-.455-1.18-1.11-1.494-1.11-1.494-.908-.636.069-.623.069-.623 1.004.072 1.532 1.054 1.532 1.054.892 1.564 2.341 1.112 2.91.85.091-.664.349-1.112.635-1.368-2.221-.259-4.556-1.137-4.556-5.063 0-1.119.389-2.034 1.029-2.751-.103-.26-.446-1.304.098-2.718 0 0 .84-.276 2.75 1.051A9.35 9.35 0 0 1 12 6.836a9.3 9.3 0 0 1 2.504.344c1.909-1.327 2.748-1.051 2.748-1.051.546 1.414.202 2.458.1 2.718.64.717 1.027 1.632 1.027 2.751 0 3.936-2.339 4.801-4.566 5.055.359.319.679.947.679 1.909 0 1.379-.012 2.491-.012 2.829 0 .276.18.593.688.492C19.138 20.61 22 16.772 22 12.248 22 6.589 17.523 2 12 2Z"/>
+            </svg>
+          </div>
+          <div class="contact-detail">
+            <div class="label">GitHub</div>
+            <div class="value">
+              <a href="https://github.com/ashusharan4794" target="_blank" rel="noopener noreferrer">ashusharan4794</a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon" style="background:rgba(236,72,153,0.15);">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor">
+              <path d="M20.447 20.452H16.89V14.87c0-1.331-.027-3.045-1.857-3.045-1.859 0-2.143 1.451-2.143 2.949v5.678H9.333V9h3.414v1.561h.049c.476-.9 1.637-1.85 3.37-1.85 3.604 0 4.269 2.372 4.269 5.455v6.286ZM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124ZM7.116 20.452H3.558V9h3.558v11.452ZM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003Z"/>
+            </svg>
+          </div>
+          <div class="contact-detail">
+            <div class="label">LinkedIn</div>
+            <div class="value">
+              <a href="https://www.linkedin.com/in/ashu-sharan-853642399" target="_blank" rel="noopener noreferrer">linkedin.com/in/ashusharan</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Designed & Built with ♥ · Ashu Sharan · Frontend Developer · Bengaluru 2025</p>
+  </footer>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
